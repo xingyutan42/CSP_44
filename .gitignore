@@ -24,3 +24,32 @@ $RECYCLE.BIN/
 .idea/
 .vscode/
 *.log
+
+# C / C++ 编译产物（Dev-C++ / 小熊猫 C++ / g++ / MSVC）
+*.exe
+*.o
+*.obj
+*.out
+*.a
+*.lib
+*.dll
+*.exe.stackdump
+*.stackdump
+
+# Dev-C++ / 小熊猫 C++ 工程与中间文件
+*.layout
+*.depend
+*.dev
+Makefile.win
+*.gch
+*.pch
+
+# 大型输入 / 输出测试数据
+*.in
+*.ans
+input*.txt
+output*.txt
+test*.txt
+
+# 本地个人笔记（不公开）
+Git使用教程.md
